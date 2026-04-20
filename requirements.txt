@@ -1,0 +1,13 @@
+pandas
+pyarrow
+numpy
+pennylane
+matplotlib
+yfinance
+pandas_datareader
+torch
+torchsummary
+scikit-learn
+ipykernel
+scienceplots-2.1.1
+torchdyn==1.0.6
